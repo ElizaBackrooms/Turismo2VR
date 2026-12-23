@@ -1,0 +1,31 @@
+# Android/Gradle build outputs
+.gradle/
+build/
+app/build/
+app/.cxx/
+build-host/
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.vs/
+.vscode/
+
+# Disc images / game ROMs (copyrighted, never commit)
+*.bin
+*.cue
+*.iso
+*.img
+*.7z
+
+# Test captures
+test_output/
+*.mp4
+*.mov
+
+# OS noise
+nul
+Thumbs.db
